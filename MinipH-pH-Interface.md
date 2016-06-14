@@ -1,1 +1,1 @@
-https://www.sparkyswidgets.com/product/miniph/
+http://www.sparkyswidgets.com/portfolio-item/miniph-i2c-ph-interface/
