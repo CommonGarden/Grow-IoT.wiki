@@ -4,6 +4,8 @@
 * [Documentation](http://atlas-scientific.com/_files/_datasheets/_circuit/DO_EZO_Datasheet.pdf)
 
 ### Johnny-Five + Grow.js example
+Note: for this to work, the circuit needs to be I2C mode. Instructions for this can be found in the [documentation](http://atlas-scientific.com/_files/_datasheets/_circuit/DO_EZO_Datasheet.pdf).
+
 ```javascript
 // Require the Grow.js build and johnny-five library.
 var GrowInstance = require('Grow.js');
