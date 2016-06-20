@@ -3,7 +3,7 @@
 * [Product page](https://www.atlas-scientific.com/product_pages/kits/do_kit.html)
 * [Documentation](http://atlas-scientific.com/_files/_datasheets/_circuit/DO_EZO_Datasheet.pdf)
 
-### Johnny-Five example
+### Johnny-Five + Grow.js example
 ```javascript
 // Require the Grow.js build and johnny-five library.
 var GrowInstance = require('Grow.js');
