@@ -1,4 +1,8 @@
-Welcome to the Grow-IoT wiki!
+# Welcome to the Grow-IoT wiki!
 
-We're going to be working to document all the things you can connect and do with Grow-IoT...
+## Useful sensors or Hydroponics, Aquaponics, Aeroponics, etc:
 
+#### Atlas Scientific
+* [Conductivity sensor](https://github.com/CommonGarden/Grow-IoT/wiki/Atlas-Scientific-Conductivity)
+* [pH sensor](https://github.com/CommonGarden/Grow-IoT/wiki/Atlas-Scientific-pH-Kit)
+* [Dissolved oxygen sensor](https://github.com/CommonGarden/Grow-IoT/wiki/Atlas-Scientific-Dissolved-Oxygen-Kit)
