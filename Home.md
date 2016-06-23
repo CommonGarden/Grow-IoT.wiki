@@ -1,6 +1,6 @@
 # Welcome to the Grow-IoT wiki!
 
-## Useful sensors or Hydroponics, Aquaponics, Aeroponics, etc:
+## Useful sensors for Hydroponics, Aquaponics, Aeroponics, etc:
 
 #### Atlas Scientific
 * [Conductivity sensor](https://github.com/CommonGarden/Grow-IoT/wiki/Atlas-Scientific-Conductivity)
