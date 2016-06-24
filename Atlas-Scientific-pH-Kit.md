@@ -38,7 +38,7 @@ board.on('ready', function start() {
                     // Request a reading
                     board.i2cWrite(0x63, [0x52, 0x00]);
                     // Read response.
-                    board.i2cRead(0x63, 0x00, 7, function (bytes) {
+                    board.i2cRead(0x63, 7, function (bytes) {
                         var bytelist = [];
                         if (bytes[0] === 1) {
                             for (i = 0; i < bytes.length; i++) {
