@@ -20,8 +20,7 @@ board.on('ready', function start() {
     var grow = new GrowInstance({
     	host: 'IP_ADDRESS_OF_GROW-IOT_SERVER',
     	port: 3000,
-        name: 'BMP280', // The display name for the thing.
-        desription: 'BMP280',
+        name: 'BME280', // The display name for the thing.
         username: 'YOURUSERNAMEHERE', // The username of the account you want this device to be added to.
         actions: {
             temp_data: {
