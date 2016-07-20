@@ -22,34 +22,32 @@ board.on('ready', function() {
   // Create an Led on pin 7 on P1 (GPIO4)
   var led = new five.Led('P1-7');
   
-    // Create a new grow instance.
-    var grow = new GrowInstance({
-        name: 'Raspberry Pi LED', // The display name for the thing.
-        username: 'YOURUSERNAMEHERE', // The username of the account you want this device to be added to.
-        properties: {
-            state: 'off'
-        },
-        actions: {
-            turn_light_on: {
-                name: 'On', // Display name for the action
-                description: 'Turns the light on.', // Optional description
-                schedule: 'at 9:00am', // Optional scheduling using later.js
-                function: function () {
-                    LED.high();
-                    console.log('light on');
-                    grow.set('state', 'on').emitEvent('Light on');
-                }
-            },
-            turn_light_off: {
-                name: 'off',
-                schedule: 'at 8:30pm',
-                function: function () {
-                    LED.low();
-                    console.log('light off');
-                    grow.set('state', 'off').emitEvent('Light off');
-                }
-            }
-        }
-    });
+  // Create a new grow instance.
+  var grow = new GrowInstance({
+      name: 'Raspberry Pi LED', // The display name for the thing.
+      username: 'YOURUSERNAMEHERE', // The username of the account you want this device to be added to.
+      properties: {
+          state: 'off'
+      },
+      actions: {
+          turn_light_on: {
+              name: 'On', // Display name for the action
+              function: function () {
+                  LED.high();
+                  console.log('light on');
+                  grow.set('state', 'on').emitEvent('Light on');
+               }
+          },
+          turn_light_off: {
+              name: 'off',
+              schedule: 'at 8:30pm',
+              function: function () {
+                  LED.low();
+                  console.log('light off');
+                  grow.set('state', 'off').emitEvent('Light off');
+              }
+          }
+      }
+  });
 });
 ```
