@@ -8,7 +8,9 @@ Install Johnny-five, raspi-io, and Grow.js:
 npm install johnny-five raspi-io Grow.js
 ```
 
-Here's a modified example you can try to get you started. It simply turns an LED on the Rasp-pi on / off.
+Here's a modified example you can try to get you started. It simply turns an LED on the Rasp-pi on / off
+
+Run the Grow-IoT meteor app on your local computer or a cloud instance. You will need an account on the instance as well as the IP address of the instance to connect the Pi.
 
 ```
 var raspi = require('raspi-io');
@@ -24,7 +26,9 @@ board.on('ready', function() {
   
   // Create a new grow instance.
   var grow = new GrowInstance({
-      name: 'Raspberry Pi LED', // The display name for the thing.
+      host: 'YOUR_INSTANCE_IP', // Put the IP address of where you are running Grow-IoT here.
+      port: 3000,
+      name: 'Raspberry Pi LED',
       username: 'YOURUSERNAMEHERE', // The username of the account you want this device to be added to.
       properties: {
           state: 'off'
