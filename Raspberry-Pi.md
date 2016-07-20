@@ -39,8 +39,7 @@ board.on('ready', function() {
                }
           },
           turn_light_off: {
-              name: 'off',
-              schedule: 'at 8:30pm',
+              name: 'Off',
               function: function () {
                   LED.low();
                   console.log('light off');
