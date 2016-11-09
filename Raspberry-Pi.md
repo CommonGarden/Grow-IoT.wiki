@@ -26,30 +26,29 @@ board.on('ready', function() {
   
   // Create a new grow instance.
   var grow = new GrowInstance({
-      host: 'YOUR_INSTANCE_IP', // Put the IP address of where you are running Grow-IoT here.
-      port: 3000,
-      name: 'Raspberry Pi LED',
-      username: 'YOURUSERNAMEHERE', // The username of the account you want this device to be added to.
+      uuid: 'PASTE_UUID_HERE',
+      token: 'PASTE_TOKEN_HERE',
       properties: {
-          state: 'off'
-      },
-      actions: {
-          turn_light_on: {
-              name: 'On', // Display name for the action
-              function: function () {
-                  LED.high();
-                  console.log('light on');
-                  grow.set('state', 'on').emitEvent('Light on');
-               }
+          name: {
+            type: String,
+            value:'Raspberry Pi LED'
           },
-          turn_light_off: {
-              name: 'Off',
-              function: function () {
-                  LED.low();
-                  console.log('light off');
-                  grow.set('state', 'off').emitEvent('Light off');
-              }
+          state: {
+            type: String,
+            value:'off'
           }
+      },
+
+      turn_light_on: function () {
+        LED.high();
+        console.log('light on');
+        grow.set('state', 'on').emitEvent('Light on');
+      },
+
+      turn_light_off: function () {
+        LED.low();
+        console.log('light off');
+        grow.set('state', 'off').emitEvent('Light off');
       }
   });
 });

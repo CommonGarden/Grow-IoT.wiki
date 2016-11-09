@@ -24,39 +24,30 @@ board.on('ready', function start() {
 
     // Create a new grow instance.
     var grow = new GrowInstance({
-        name: 'Conductivity sensor', // The display name for the thing.
-        desription: 'Atlas Scientific Conductivity sensor',
-        username: 'YOURUSERNAMEHERE', // The username of the account you want this device to be added to.
+        uuid: 'PASTE_UUID_HERE',
+        token: 'PASTE_TOKEN_HERE',
         properties: {},
-        actions: {
-            log_ec_data: {
-                name: 'Conductivity sensor',
-                template: 'sensor',
-                type: 'EC', // Currently needed for visualization component... HACK.
-                schedule: 'every 1 second',
-                function: function () {
-                    // Request a reading
-                    board.i2cWrite(0x64, [0x52, 0x00]);
-                    // Read response.
-                    board.i2cRead(0x64, 0x00, 7, function (bytes) {
-                        var bytelist = [];
-                        if (bytes[0] === 1) {
-                            for (i = 0; i < bytes.length; i++) {
-                                if (bytes[i] !== 1 && bytes[i] !== 0) {
-                                    bytelist.push(ascii.symbolForDecimal(bytes[i]));
-                                }
-                            }
-                            EC_reading = bytelist.join('');
+        log_ec_data: function () {
+            // Request a reading
+            board.i2cWrite(0x64, [0x52, 0x00]);
+            // Read response.
+            board.i2cRead(0x64, 0x00, 7, function (bytes) {
+                var bytelist = [];
+                if (bytes[0] === 1) {
+                    for (i = 0; i < bytes.length; i++) {
+                        if (bytes[i] !== 1 && bytes[i] !== 0) {
+                            bytelist.push(ascii.symbolForDecimal(bytes[i]));
                         }
-                    });
-
-                    // // Send value to Grow-IoT
-                    grow.sendData({
-                      type: 'EC',
-                      value: EC_reading
-                    });
+                    }
+                    EC_reading = bytelist.join('');
                 }
-            }
+            });
+
+            // // Send value to Grow-IoT
+            grow.sendData({
+              type: 'EC',
+              value: EC_reading
+            });
         }
     });
 });

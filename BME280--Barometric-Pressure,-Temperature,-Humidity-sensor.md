@@ -12,56 +12,51 @@ var board = new five.Board();
 
 // When board emits a 'ready' event run this start function.
 board.on('ready', function start() {
-    var multi = new five.Multi({
-        controller: "BME280"
-    });
-
     // Create a new grow instance.
     var grow = new GrowInstance({
-    	host: 'IP_ADDRESS_OF_GROW-IOT_SERVER',
-    	port: 3000,
-        name: 'BME280', // The display name for the thing.
-        username: 'YOURUSERNAMEHERE', // The username of the account you want this device to be added to.
-        actions: {
-            temp_data: {
-                name: 'Temperature sensor', 
-                template: 'sensor',
-                type: 'temperature',
-                schedule: 'every 2 seconds',
-                function: function () {
-                    // // Send value to Grow-IoT
-                    grow.log({
-                      type: 'temperature',
-                      value: multi.temperature.celsius
-                    });
-                }
-            },
-            barometric: {
-                name: 'Barometric pressure sensor', 
-                template: 'sensor',
-                type: 'barometric',
-                schedule: 'every 2 seconds',
-                function: function () {
-                    // // Send value to Grow-IoT
-                    grow.log({
-                      type: 'barometric',
-                      value: multi.barometer.pressure
-                    });
-                }
-            },
-            humidity: {
-                name: 'Barometric pressure sensor', 
-                template: 'sensor',
-                type: 'humidity',
-                schedule: 'every 2 seconds',
-                function: function () {
-                    // // Send value to Grow-IoT
-                    grow.log({
-                      type: 'humidity',
-                      value: multi.hygrometer.relativeHumidity
-                    });
-                }
+        uuid: 'PASTE_UUID_HERE',
+        token: 'PASTE_TOKEN_HERE',
+        properties: {
+            name: {
+                type: String,
+                value:'BME280'
             }
+        },
+
+        start: function () {
+            var multi = new five.Multi({
+                controller: "BME280"
+            });
+
+            setInterval(function() {
+                grow.call('temp_data');
+                grow.call('barometric_data');
+                grow.call('humidity_data')
+            }, 2000);
+        },
+
+        temp_data: function () {
+            // Send value to Grow-IoT
+            grow.emit({
+              type: 'temperature',
+              value: multi.temperature.celsius
+            });
+        },
+
+        barometric_data: function () {
+            // Send value to Grow-IoT
+            grow.log({
+              type: 'barometric',
+              value: multi.barometer.pressure
+            });
+        },
+        
+        humidity_data: function () {
+            // Send value to Grow-IoT
+            grow.log({
+              type: 'humidity',
+              value: multi.hygrometer.relativeHumidity
+            });
         }
     });
 });
