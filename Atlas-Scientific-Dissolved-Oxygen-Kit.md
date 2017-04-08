@@ -17,23 +17,17 @@ var board = new five.Board();
 
 // When board emits a 'ready' event run this start function.
 board.on('ready', function start() {
-    // This must be called prior to any I2C reads or writes.
-    this.i2cConfig();
-
     var DO_reading;
 
     // Create a new grow instance.
     var grow = new GrowInstance({
-        properties: {
-            min: {
-                type: Number,
-                value: 5.5
-            }
-        },
-        
-        log_do_data: function () {
-            // Request a reading
-            board.i2cWrite(0x61, [0x52, 0x00]);
+        uuid: 'PASTE_UUID_HERE',
+        token: 'PASTE_TOKEN_HERE',
+        properties: {},
+        start: function () {
+            // This must be called prior to any I2C reads or writes.
+            board.i2cConfig();
+
             // Read response.
             board.i2cRead(0x61, 14, function (bytes) {
                 var bytelist = [];
@@ -46,16 +40,17 @@ board.on('ready', function start() {
                     DO_reading = bytelist.join('');
                 }
             });
+        },
 
-            // // Send value to Grow-IoT
+        log_do_data: function () {
+            // Request a reading
+            board.i2cWrite(0x61, [0x52, 0x00]);
+
+            // Send value to Grow-IoT
             grow.emit({
               type: 'D.O.',
               value: DO_reading
             });
-        },
-
-        check_do_data: function () {
-            return;
         }
     });
 });
