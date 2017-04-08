@@ -12,14 +12,11 @@ var GrowInstance = require('Grow.js');
 var five = require('johnny-five');
 var ascii = require('ascii-codes');
 
-// Create a new board object
+// Create a new board object, not if you're using a Raspberry Pi use raspi-io.
 var board = new five.Board();
 
 // When board emits a 'ready' event run this start function.
 board.on('ready', function start() {
-    // This must be called prior to any I2C reads or writes.
-    this.i2cConfig();
-
     var EC_reading;
 
     // Create a new grow instance.
@@ -27,9 +24,10 @@ board.on('ready', function start() {
         uuid: 'PASTE_UUID_HERE',
         token: 'PASTE_TOKEN_HERE',
         properties: {},
-        log_ec_data: function () {
-            // Request a reading
-            board.i2cWrite(0x64, [0x52, 0x00]);
+        start: function () {
+            // This must be called prior to any I2C reads or writes.
+            board.i2cConfig();
+
             // Read response.
             board.i2cRead(0x64, 0x00, 7, function (bytes) {
                 var bytelist = [];
@@ -42,6 +40,11 @@ board.on('ready', function start() {
                     EC_reading = bytelist.join('');
                 }
             });
+        },
+
+        log_ec_data: function () {
+            // Request a reading
+            board.i2cWrite(0x64, [0x52, 0x00]);
 
             // // Send value to Grow-IoT
             grow.sendData({
