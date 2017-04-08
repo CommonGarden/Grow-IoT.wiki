@@ -42,7 +42,7 @@ board.on('ready', function start() {
 
         log_temp_data: function () {
             // Request a reading
-            board.i2cWrite(0x64, [0x52, 0x00]);
+            board.i2cWrite(0x66, [0x52, 0x00]);
 
             // // Send value to Grow-IoT
             grow.sendData({
