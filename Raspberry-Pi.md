@@ -51,6 +51,7 @@ board.on('ready', function() {
         grow.set('state', 'off').emitEvent('Light off');
       }
   });
+
   // Connect to a Grow-IoT instance using the connect method.
   grow.connect({
       host: '', // The IP address of where your Grow-IoT server is running if you're on a local network
