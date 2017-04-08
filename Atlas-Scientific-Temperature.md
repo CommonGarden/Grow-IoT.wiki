@@ -1,5 +1,3 @@
-# Atlas Scientific Temperature
-
 * [Product page](https://www.atlas-scientific.com/temperature.html)
 * [Documentation](https://www.atlas-scientific.com/_files/_datasheets/_circuit/EZO_RTD_Datasheet.pdf)
 
