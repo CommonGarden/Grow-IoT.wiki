@@ -10,7 +10,7 @@ npm install johnny-five raspi-io Grow.js
 
 Run the Grow-IoT meteor app on your local computer or a cloud instance. You will need an account on the instance as well as the IP address of the instance to connect the Pi.
 
-Here's a modified example you can try to get you started. It simply turns an LED on the Rasp-pi on / off. **Note: be sure to add your Ip address and account information in the Grow.js config object.**
+Here's a modified example you can try to get you started. It simply turns an LED on the Rasp-pi on / off.
 
 ```
 var raspi = require('raspi-io');
@@ -51,5 +51,20 @@ board.on('ready', function() {
         grow.set('state', 'off').emitEvent('Light off');
       }
   });
-});
+  // Connect to a Grow-IoT instance using the connect method.
+  grow.connect({
+      host: '', // The IP address of where your Grow-IoT server is running if you're on a local network
+  });
+
+  //// Another example, ssl on a cloud instance.
+  //  growHub.connect({
+  //    host: "grow.commongarden.org",
+  //    tlsOpts: {
+  //      tls: {
+  //        servername: "galaxy.meteor.com"
+  //      }
+  //    },
+  //    port: 443,
+  //    ssl: true
+  // });
 ```
