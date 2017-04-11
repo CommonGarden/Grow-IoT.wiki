@@ -8,3 +8,5 @@ const example = new Grow({});
 example.connect({
   host: 'YOUR_SERVER_IP_ADDRESS_HERE
 });
+
+```
