@@ -1,4 +1,4 @@
-* [Cloud setup](https://commongarden.org)
+* [Cloud setup](https://github.com/CommonGarden/Grow-IoT/wiki/Cloud-setup)
 * [Elastic support](https://commongarden.org)
 * [Influx support](https://github.com/CommonGarden/Grow-IoT/wiki/Influx-DB)
 * [Running locally](https://github.com/CommonGarden/Grow-IoT/wiki/Running-locally)
