@@ -6,7 +6,6 @@ Simply get the IP address of your server and when you connect a device using the
 
 const example = new Grow({});
 example.connect({
-  host: 'YOUR_SERVER_IP_ADDRESS_HERE
+  host: 'YOUR_SERVER_IP_ADDRESS_HERE'
 });
-
 ```
