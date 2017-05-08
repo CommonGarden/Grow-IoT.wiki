@@ -26,5 +26,13 @@ Great! We're not done yet. Now we're going to install and setup [meteor-up](http
 npm install -g mup
 ```
 
+Next we're going to leave the `Grow-IoT` directory and make a new `app-deploy` directory.
+
+```bash
+cd ..
+mkdir app-deploy && cd app-deploy
+mup init
+mup setup
+```
 
 
