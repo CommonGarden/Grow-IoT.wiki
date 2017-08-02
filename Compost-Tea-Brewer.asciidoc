@@ -1,7 +1,8 @@
 This is the project page for the compost tea brewer.
 
 Code from old tea brewer/worm bin monitor sketch:
-`// PINS: A0=TEMT6000, A1=Sharp, D2=worm-bin-innter-DHT, D3=outer-DHT, D4=worm-bin-DS, D5=brew-tank-DS, D6=heat-mat-relay1, D7=immersion-heater-relay2, D8=brew-pump-relay3, D9=airstone-pump-relay4
+____
+// PINS: A0=TEMT6000, A1=Sharp, D2=worm-bin-innter-DHT, D3=outer-DHT, D4=worm-bin-DS, D5=brew-tank-DS, D6=heat-mat-relay1, D7=immersion-heater-relay2, D8=brew-pump-relay3, D9=airstone-pump-relay4
 //
 
 
@@ -30,4 +31,4 @@ int incomingByte;                   // a variable to read incoming serial data i
 #define relay2_PIN 7                //relay for worm tea brewing immersion heater
 #define relay3_PIN 8                //relay for main tea brewing air pump
 #define relay4_PIN 9                //relay for nighttime airstone-pump
-`
+____
