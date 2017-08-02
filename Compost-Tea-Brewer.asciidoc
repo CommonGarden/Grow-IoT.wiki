@@ -8,9 +8,6 @@ ____
 
 #include <dht11.h>
 
-dht11 DHT1;
-dht11 DHT2;
-
 #define DHT1_PIN 2                  //inner (bottom bin) DHT
 #define DHT2_PIN 3                  //outer (ambient air) DHT
 
@@ -24,8 +21,6 @@ dht11 DHT2;
 #define ambi1_PIN A0                //TEMT6000 sensor
 #define ambi2_PIN A1                //Sharp sensor
 
-
-int incomingByte;                   // a variable to read incoming serial data into
 
 #define relay1_PIN 6                //relay for heat mat under worm bins
 #define relay2_PIN 7                //relay for worm tea brewing immersion heater
