@@ -9,10 +9,10 @@ Code from old tea brewer/worm bin monitor arduino sketch:
 // D3=outer-DHT11
 // D4=brew-tank-DS
 // D5=worm-bin-DS
-// D6=heat-mat-relay1
-// D7=immersion-heater-relay2
-// D8=brew-pump-relay3
-// D9=airstone-pump-relay4
+// D6=heater-relay1
+// D7=airlift-relay2
+// D8=aerator-relay3
+// D9=output-relay4
 */
 
 
