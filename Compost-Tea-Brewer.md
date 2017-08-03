@@ -5,7 +5,7 @@ Code from old tea brewer/worm bin monitor arduino sketch:
 /* PINS: 
 // A0=TEMT6000
 // A1=Sharp
-// D2=worm-bin-innter-DHT11
+// D2=inner-DHT11
 // D3=outer-DHT11
 // D4=brew-tank-DS
 // D5=worm-bin-DS
