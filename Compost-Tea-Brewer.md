@@ -1,10 +1,12 @@
 This is the project page for the compost tea brewer.
 
-Code from old tea brewer/worm bin monitor arduino sketch:
+Code from [old] tea brewer/worm bin monitor arduino sketch:
 ```
 /* PINS: 
 // A0=TEMT6000
 // A1=Sharp
+// A2=eTape-signal
+// A3=eTape-ref
 // D2=inner-DHT11
 // D3=outer-DHT11
 // D4=brew-tank-DS
