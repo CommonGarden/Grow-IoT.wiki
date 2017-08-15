@@ -34,4 +34,17 @@ Code from old tea brewer/worm bin monitor arduino sketch:
 #define relay2_PIN 7                //relay for primary airlift pump
 #define relay3_PIN 8                //relay for secondary air pump
 #define relay4_PIN 9                //relay for output/sensor/recirc pump
+
+
+  // initialize the relay pins as an output:
+  pinMode(relay1_PIN, OUTPUT);
+  pinMode(relay2_PIN, OUTPUT);
+  pinMode(relay3_PIN, OUTPUT);
+  pinMode(relay4_PIN, OUTPUT);   
+
+  //setup for ywrobot "inverted" open-collector relay boards  
+  digitalWrite(relay1_PIN,HIGH);
+  digitalWrite(relay2_PIN,HIGH);
+  digitalWrite(relay3_PIN,HIGH);
+  digitalWrite(relay4_PIN,HIGH);
 ```
