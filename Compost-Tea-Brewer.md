@@ -1,5 +1,34 @@
 This is the project page for the compost tea brewer.
 
+```
+$ git clone https://github.com/CommonGarden/Grow.js.git
+$ cd Grow.js
+$ npm install
+
+$ cd Grow.js/examples/rasp-pi
+$ sudo nano bioreactor.js
+
+/* [edits:]
+// - specific pin names/connections
+// - uuid//token
+// - host IP
+*/
+
+//to start device driver
+$ sudo node bioreactor.js	
+
+//optional way to start #1
+$ sudo npm install pm2 -g
+$ sudo pm2 start bioreactor.js
+
+//optional way to start #2
+$ sudo npm install forever -g
+$ sudo forever start bioreactor.js
+```
+
+https://www.npmjs.com/package/forever
+
+
 Code from [old] tea brewer/worm bin monitor arduino sketch:
 ```
 /* PINS: 
