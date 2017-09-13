@@ -9,3 +9,18 @@ example.connect({
   host: 'YOUR_SERVER_IP_ADDRESS_HERE'
 });
 ```
+
+
+Installation:
+```
+$ curl https://install.meteor.com/ | sh
+
+$ git clone https://github.com/CommonGarden/Grow-IoT
+$ cd Grow-IoT
+$ meteor npm install
+$ meteor
+```
+
+then...
+- register user (webUI)
+- add device (webUI)
