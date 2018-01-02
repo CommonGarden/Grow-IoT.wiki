@@ -1,4 +1,6 @@
-Grow-IoT is extensible by design and can work with a large number of sensors, actuators, devices, and micro controllers. ([Read about how to get started with a Raspberry Pi](https://github.com/CommonGarden/Grow-IoT/wiki/Raspberry-Pi))
+Grow-IoT is extensible by design and can work with a large number of sensors, actuators, devices, and micro controllers. 
+* [Getting started with a Raspberry Pi](https://github.com/CommonGarden/Grow-IoT/wiki/Raspberry-Pi)
+* [Basic Raspberry Pi Example](https://github.com/CommonGarden/BasicRaspberryPiExample)
 
 ## Sensors
 
