@@ -4,13 +4,23 @@ Grow-IoT is extensible by design and can work with a large number of sensors, ac
 
 ## Sensors
 
-* [TSL2561 Light sensor](https://github.com/CommonGarden/Grow-IoT/wiki/Luminosity-Lux-Light-Sensor)
-* [BME280 Barometric Pressure, Temperature, Humidity](https://github.com/CommonGarden/Grow-IoT/wiki/BME280--Barometric-Pressure,-Temperature,-Humidity-sensor)
-* [MiCS5524 CO, Alcohol and VOC Gas Sensor](https://github.com/CommonGarden/Grow-IoT/wiki/Adafruit-MiCS5524-CO,-Alcohol-and-VOC-Gas-Sensor)
+* [Light sensor (TSL2561)](https://github.com/CommonGarden/Grow-IoT/wiki/Luminosity-Lux-Light-Sensor)
+* [Barometric Pressure, Air Temperature, & Relative Humidity sensor (BME280)](https://github.com/CommonGarden/Grow-IoT/wiki/BME280--Barometric-Pressure,-Temperature,-Humidity-sensor)
+* CO2 sensor (MH-Z16) 
+* [CO, Alcohol and VOC Gas sensor (MiCS5524)](https://github.com/CommonGarden/Grow-IoT/wiki/Adafruit-MiCS5524-CO,-Alcohol-and-VOC-Gas-Sensor)
+* Capacitive moisture sensors
+
+* Raspberry Pi Cameras
 
 #### Atlas Scientific
 * [Conductivity sensor](https://github.com/CommonGarden/Grow-IoT/wiki/Atlas-Scientific-Conductivity)
 * [pH sensor](https://github.com/CommonGarden/Grow-IoT/wiki/Atlas-Scientific-pH-Kit)
 * [Dissolved oxygen sensor](https://github.com/CommonGarden/Grow-IoT/wiki/Atlas-Scientific-Dissolved-Oxygen-Kit)
-* [Temperature probe](https://github.com/CommonGarden/Grow-IoT/wiki/Atlas-Scientific-Temperature)
+* [PT-1000 Temperature probe](https://github.com/CommonGarden/Grow-IoT/wiki/Atlas-Scientific-Temperature)
+
+
+## Actuators
+* 2, 4, 8 - channel USB relay modules
+* 
+
 
