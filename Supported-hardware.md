@@ -23,7 +23,7 @@ Grow-IoT is extensible by design and can work with a large number of sensors, ac
 
 
 ## Actuators Currently Supported
-* 2, 4, 8 - channel USB relay modules
+* 2, 4, 8 - channel USB power relay modules
 * AC/DC - Dynamic Heat/Cooling control
 
 
