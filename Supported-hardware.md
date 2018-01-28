@@ -8,8 +8,8 @@ Grow-IoT is extensible by design and can work with a large number of sensors, ac
 * [Barometric Pressure, Air Temperature, & Relative Humidity sensor (BME280)](https://github.com/CommonGarden/Grow-IoT/wiki/BME280--Barometric-Pressure,-Temperature,-Humidity-sensor)
 * CO2 sensor (MH-Z16) 
 * [CO, Alcohol and VOC Gas sensor (MiCS5524)](https://github.com/CommonGarden/Grow-IoT/wiki/Adafruit-MiCS5524-CO,-Alcohol-and-VOC-Gas-Sensor)
+* Pt100 Waterproof RTD temperature probes
 * Capacitive moisture sensors
-
 * Ion-Selective Electrodes
 
 * Raspberry Pi Cameras
